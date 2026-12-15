@@ -1,0 +1,17 @@
+1) Check the system requirements => node js version => node --version
+2) Creating a cypress project folder in the computer/laptop
+3) Open the project folder in the VS code 
+4) Open the terminal in the vs code
+5) If any issues > in terminal window change it to the command prompt 
+6) Installation of the cypress app/tool
+7) https://docs.cypress.io/app/get-started/install-cypress#Install-Cypress-manually
+8) run using terminal/command prompt => npm install cypress --save-dev
+9) open the cypress tool for very first time => npx cypress open 
+10) do basic configuration => select end to end testing option
+11) click on the continue button 
+12) select the browser 
+13) click on the start end to end testing 
+14) add sample test cases 
+15) click on the examples option
+16) run the test case => using cypress>>e2e>>getting_started>> todo.cy.js
+17) check the execution's => pass or failing
